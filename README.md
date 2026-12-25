@@ -1,6 +1,6 @@
 On 5 June 2026
 
-Microsoft Conducte AI for Good Hackathon in Alliance University, Bengaluru.
+Microsoft Conducted AI for Good Hackathon in Alliance University, Bengaluru.
 
 As part of the hackathon, I developed this project.
 
